@@ -1,0 +1,10 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.19
+python-dotenv==1.0.1
+pydantic==2.10.3
+Pillow==11.0.0
+google-genai>=1.0.0
+mysql-connector-python==9.1.0
+httpx>=0.27
+# Optional heavy AI background removal (set USE_REMBG=1): pip install rembg onnxruntime
